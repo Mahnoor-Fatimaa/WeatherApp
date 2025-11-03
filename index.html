@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"> 
+</head>
+
+<body>
+  <header>
+    <h1>Weather Dashboard</h1>
+  </header>
+
+  <main>
+    
+    <section class="search-container">
+      <input type="text" id="cityInput" placeholder="Enter city name">
+      <button id="searchBtn">Search</button>
+      <button id="clearHistory">Clear History</button>
+    </section>
+
+    
+    <aside id="historyContainer">
+      <h3>Search History</h3>
+      <ul id="historyList"></ul>
+    </aside>
+
+    
+    <section id="currentWeather" class="weather-box">
+      <h2>Current Weather</h2>
+      <div id="currentDetails"></div>
+    </section>
+
+   
+    <section id="forecast" class="weather-box">
+      <h2>5-Day Forecast</h2>
+      <div id="forecastCards"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Weather Dashboard</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
